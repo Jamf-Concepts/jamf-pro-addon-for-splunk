@@ -62,12 +62,6 @@ Common issues:
 - **Zero events, no errors** — check that the Jamf Pro account has the required API privileges (use the **?** modal on the Account form).
 - **Inputs not running** — confirm the index exists and the input is enabled.
 
-## Documentation
-
-- [Changelog](CHANGELOG.md)
-- [Troubleshooting](documentation/troubleshooting.md)
-- [Migration Guide (v3.0.0)](documentation/3.0.0-migration-guide.md)
-
 ## Support
 
 Please [open an issue on GitHub](https://github.com/Jamf-Concepts/jamf-pro-addon-for-splunk/issues), or ask in the [#splunk channel on MacAdmins Slack](https://macadmins.slack.com).
