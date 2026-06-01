@@ -1,16 +1,11 @@
 ## ⚠️ Please Note
 
-Users upgrading from version 2 to version 3 of the Jamf Pro Add-on for Splunk should review the important notices included in the [change log document](CHANGELOG.md) prior to installation. 
+Users upgrading from version 2 to version 3 of the Jamf Pro Add-on for Splunk should review the important notices included in the [Upgrade Guide](Splunk-Add-On-for-Jamf%20Pro_v3-Upgrade-Guide.md) prior to installation. 
 
 
 # Jamf Pro Add-on for Splunk
 
 Bring your Jamf Pro data into Splunk. This add-on polls Jamf Pro on a schedule so you can build dashboards, write alerts, and correlate Apple device data with the rest of your Splunk environment.
-
-## Installation
-
-The Add-on is available from Splunkbase
-
 
 ## Requirements
 
