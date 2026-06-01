@@ -4,7 +4,7 @@
 
 ## Version 3.0.0
 
-Version 3 is a major release. **The accompanying [Upgrade Guide](Splunk-Add-On-for-Jamf Pro_v3-Upgrade-Guide.md) should be reviewed before installing this version.**
+Version 3 is a major release. **The accompanying [Upgrade Guide](Splunk-Add-On-for-Jamf%20Pro_v3-Upgrade-Guide.md) should be reviewed before installing this version.**
 
 
 
