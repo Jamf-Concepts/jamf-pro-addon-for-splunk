@@ -1,6 +1,6 @@
 ## ⚠️ Please Note
 
-Users upgrading from version 2 to version 3 of the Jamf Pro Add-on for Splunk should review the important notices included in the [change log document](CHANGELOG.md) prior to installation. 
+Users upgrading from version 2 to version 3 of the Jamf Pro Add-on for Splunk should review the important notices included in the [Upgrade Guide](Splunk-Add-On-for-Jamf%20Pro_v3-Upgrade-Guide.md) prior to installation. 
 
 
 # Jamf Pro Add-on for Splunk
@@ -62,16 +62,6 @@ Common issues:
 - **Zero events, no errors** — check that the Jamf Pro account has the required API privileges (use the **?** modal on the Account form).
 - **Inputs not running** — confirm the index exists and the input is enabled.
 
-## Documentation
-
-- [Changelog](CHANGELOG.md)
-- [Troubleshooting](documentation/troubleshooting.md)
-- [Migration Guide (v3.0.0)](documentation/3.0.0-migration-guide.md)
-
 ## Support
 
-Open an issue on this repository, or ask in the [#splunk channel on MacAdmins Slack](https://macadmins.slack.com).
-
-## License
-
-See [LICENSE](LICENSE) for details.
+Please [open an issue on GitHub](https://github.com/Jamf-Concepts/jamf-pro-addon-for-splunk/issues), or ask in the [#splunk channel on MacAdmins Slack](https://macadmins.slack.com).
