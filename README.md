@@ -70,8 +70,4 @@ Common issues:
 
 ## Support
 
-Open an issue on this repository, or ask in the [#splunk channel on MacAdmins Slack](https://macadmins.slack.com).
-
-## License
-
-See [LICENSE](LICENSE) for details.
+Please [open an issue on GitHub](https://github.com/Jamf-Concepts/jamf-pro-addon-for-splunk/issues), or ask in the [#splunk channel on MacAdmins Slack](https://macadmins.slack.com).
