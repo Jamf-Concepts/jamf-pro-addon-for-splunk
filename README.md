@@ -7,6 +7,11 @@ Users upgrading from version 2 to version 3 of the Jamf Pro Add-on for Splunk sh
 
 Bring your Jamf Pro data into Splunk. This add-on polls Jamf Pro on a schedule so you can build dashboards, write alerts, and correlate Apple device data with the rest of your Splunk environment.
 
+## Installation
+
+The Add-on is available from Splunkbase
+
+
 ## Requirements
 
 - The Add-on requires Python 3.13 as available in Splunk Enterprise 10.2+ or Splunk Cloud (Victoria). 
