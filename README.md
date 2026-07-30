@@ -40,7 +40,7 @@ Search for **Jamf Pro Add-on** in Splunk's app browser, or download the latest r
    - **Custom API Query** — any Classic API endpoint, or a saved Advanced Search
 5. Choose an index and a polling interval (default: daily).
 
-Events start arriving on the next poll. Search with `sourcetype=jssUapiComputer:*` for computers or `sourcetype=jamfMobileDevice:*` for mobile devices.
+Events start arriving on the next poll. Search with `sourcetype=jssUapiComputer:*` for computers or `sourcetype=jssMobileDevice:*` for mobile devices.
 
 > **Note:** If you currently use a custom API query input to poll `/JSSResource/computers` or `/JSSResource/mobiledevices`, disable them and switch to the dedicated input type for the device type. These newer inputs support json which is easier and more efficient to use than XML data supplied by Jamf Pro's Classic API. Pagination support in the newer Jamf Pro API greatly reduces the workload for your Splunk and Jamf Pro instances. Please be aware of the [deprecation of the Classic API's Computer endpoint](https://developer.jamf.com/jamf-pro/docs/deprecation-of-classic-api-computer-inventory-endpoints).
 
